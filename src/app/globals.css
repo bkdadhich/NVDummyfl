@@ -97,6 +97,8 @@
   --color-tealColor: #35c4c5;
   --color-indigoColor: #514d86;
   --color-darkBlue: #0a2b66;
+  --color-darkBackground: #0a1226;
+  --color-gradientColor: #d52b59;
 }
 
 @custom-variant dark (&:where(.dark, .dark *));

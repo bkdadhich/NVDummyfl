@@ -1,8 +1,8 @@
 
 export const articles = [
   {
-    slug: "sprint-payments-explained",
-    title: "How sprint-based payments protect clients and providers",
+    slug: "milestone-payments-explained",
+    title: "How milestone-based payments protect clients and providers",
     category: "Payments & Taxes",
     tags: ["Payments", "Milestones", "Escrow", "Clients"],
     date: "2026-09-24",

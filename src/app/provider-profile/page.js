@@ -1,4 +1,4 @@
-import PublicProviderProfile from "@/Component/PublicProviderProfile";
+import PublicProviderProfile from "@/Component/pages/PublicProviderProfile.jsx";
 import React from "react";
 
 const page = () => {

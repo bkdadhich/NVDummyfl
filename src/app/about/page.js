@@ -1,4 +1,4 @@
-import AboutUs from "@/Component/AboutUs";
+import AboutUs from "@/Component/pages/AboutUs.jsx";
 import React from "react";
 
 const page = () => {

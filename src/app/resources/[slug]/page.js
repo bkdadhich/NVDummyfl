@@ -168,13 +168,13 @@ export default async function ResourceArticlePage({ params }) {
                 </p>
 
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
-                  <Link href="/post-requirement" className="btn-style">
+                  <Link href="/post" className="btn-style">
                     Post a Requirement
                   </Link>
 
                   <Link
                     href="/talents"
-                    className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-darkBlue px-6 py-3 text-sm font-bold text-darkBlue transition hover:bg-darkBlue hover:text-white dark:border-white dark:text-white dark:hover:bg-white dark:hover:text-darkBlue"
+                    className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-darkBlue px-6 py-3 text-sm font-bold text-darkBlue transition hover:bg-darkBackground hover:text-white dark:border-white dark:text-white dark:hover:bg-white dark:hover:text-darkBlue"
                   >
                     Find Talent
                   </Link>

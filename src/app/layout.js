@@ -1,12 +1,12 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Footer from "@/Component/Footer";
-import Navbar from "@/Component/Navbar";
-import BackToTop from "@/Component/BackToTop";
-import AriaAssistant from "@/Component/AriaAssistant";
-import ReadingProgress from "@/Component/ReadingProgress";
-import GoogleTranslate from "@/Component/GoogleTranslate";
-import CookieConsent from "@/Component/CookieConsent";
+import Footer from "@/Component/common/Footer.jsx";
+import Navbar from "@/Component/common/Navbar.jsx";
+import BackToTop from "@/Component/common/BackToTop.jsx";
+import AriaAssistant from "@/Component/common/AriaAssistant.jsx";
+import ReadingProgress from "@/Component/common/ReadingProgress.jsx";
+import GoogleTranslate from "@/Component/common/GoogleTranslate.jsx";
+import CookieConsent from "@/Component/common/CookieConsent.jsx";
 
 
 const geistSans = Geist({

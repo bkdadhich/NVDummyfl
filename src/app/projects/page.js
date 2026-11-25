@@ -1,4 +1,4 @@
-import Projects from "@/Component/Projects";
+import Projects from "@/Component/pages/Projects.jsx";
 import React from "react";
 
 const page = () => {

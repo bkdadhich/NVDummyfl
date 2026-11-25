@@ -1,12 +1,12 @@
-import FeaturedBlogSection from "@/Component/FeaturedBlogSection";
-import HeroSection from "@/Component/HeroSection.jsx";
-import HomePageSections from "@/Component/HomePageSections";
-import HomeQuestionsSection from "@/Component/HomeQuestionsSection";
-import HowItWorks from "@/Component/HowItWorks";
-import LogoSlider from "@/Component/LogoSlider";
-import ProjectDiscoverySection from "@/Component/ProjectDiscoverySection";
-import ServicesSection from "@/Component/ServiceSection";
-import UserTypesSection from "@/Component/UserTypesSection";
+import FeaturedBlogSection from "@/Component/home/FeaturedBlogSection.jsx";
+import HeroSection from "@/Component/home/HeroSection.jsx";
+import HomePageSections from "@/Component/home/HomePageSections.jsx";
+import HomeQuestionsSection from "@/Component/home/HomeQuestionsSection.jsx";
+import HowItWorks from "@/Component/home/HowItWorks.jsx";
+import LogoSlider from "@/Component/home/LogoSlider.jsx";
+import ProjectDiscoverySection from "@/Component/home/ProjectDiscoverySection.jsx";
+import ServicesSection from "@/Component/home/ServiceSection.jsx";
+import UserTypesSection from "@/Component/home/UserTypesSection.jsx";
 
 import React from "react";
 

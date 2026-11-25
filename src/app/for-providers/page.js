@@ -1,6 +1,6 @@
 
-import PublicProviderProfile from "@/Component/PublicProviderProfile";
+import ForProvidersPage from "@/Component/pages/ForProvidersPage";
 
 export default function ProviderProfilePage() {
-  return <PublicProviderProfile />;
+  return <ForProvidersPage />;
 }
